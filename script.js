@@ -330,3 +330,124 @@ function showToast(message) {
 renderProducts(products);
 updateBagUI();
 updateWishlistUI();
+/* =========================================
+   WOMEN'S CLOTHES SECTION LOGIC
+   ========================================= */
+const womenClothesItems = [
+  {
+    id: 101,
+    brand: "MANGO",
+    title: "Women Red Asymmetric Dress",
+    category: "Women",
+    subCategory: "Dresses",
+    price: 2199,
+    discount: "(50% OFF)",
+    image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: 102,
+    brand: "ZARA",
+    title: "Women Floral Summer Maxi Dress",
+    category: "Women",
+    subCategory: "Dresses",
+    price: 1899,
+    discount: "(35% OFF)",
+    image: "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: 103,
+    brand: "VERO MODA",
+    title: "Women Relaxed Linen Shirt & Top",
+    category: "Women",
+    subCategory: "Tops & Kurtas",
+    price: 1399,
+    discount: "(30% OFF)",
+    image: "https://images.unsplash.com/photo-1564257631407-4deb25f9c8e7?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: 104,
+    brand: "FABINDIA",
+    title: "Women Embroidered Cotton Kurta",
+    category: "Women",
+    subCategory: "Tops & Kurtas",
+    price: 1599,
+    discount: "(25% OFF)",
+    image: "https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: 105,
+    brand: "LEVI'S",
+    title: "Women High-Rise Straight Jeans",
+    category: "Women",
+    subCategory: "Bottoms",
+    price: 2499,
+    discount: "(35% OFF)",
+    image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: 106,
+    brand: "ONLY",
+    title: "Women Pleated Midi Skirt",
+    category: "Women",
+    subCategory: "Bottoms",
+    price: 1499,
+    discount: "(40% OFF)",
+    image: "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=600&q=80"
+  }
+];
+
+function openWomenClothesSection() {
+  const section = document.getElementById("women-clothes-section");
+  section.style.display = "block";
+  renderWomenClothes(womenClothesItems);
+  section.scrollIntoView({ behavior: "smooth" });
+}
+
+function closeWomenClothesSection() {
+  document.getElementById("women-clothes-section").style.display = "none";
+  filterCategory("All");
+}
+
+function filterWomenClothes(subCat, btnElement) {
+  document.querySelectorAll(".sub-filter-btn").forEach((btn) => btn.classList.remove("active"));
+  if (btnElement) btnElement.classList.add("active");
+
+  if (subCat === "All") {
+    renderWomenClothes(womenClothesItems);
+  } else {
+    renderWomenClothes(womenClothesItems.filter((item) => item.subCategory === subCat));
+  }
+}
+
+function renderWomenClothes(items) {
+  const grid = document.getElementById("womenClothesGrid");
+  grid.innerHTML = "";
+
+  items.forEach((product) => {
+    const isWished = wishlist.some((w) => w.id === product.id);
+    const card = document.createElement("div");
+    card.className = "product-card";
+    card.innerHTML = `
+      <button class="wish-heart ${isWished ? "active" : ""}" onclick="toggleWishlist(${product.id})">
+        <i class="${isWished ? "fa-solid" : "fa-regular"} fa-heart"></i>
+      </button>
+      <img src="${product.image}" alt="${product.title}" loading="lazy" />
+      <div class="product-info">
+        <div class="product-brand">${product.brand}</div>
+        <div class="product-title">${product.title}</div>
+        <div class="product-price">Rs. ${product.price} <span class="discount-tag">${product.discount}</span></div>
+        <button class="add-bag-btn" onclick="addWomenClothToBag(${product.id})">ADD TO BAG</button>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function addWomenClothToBag(id) {
+  const item = womenClothesItems.find((p) => p.id === id);
+  if (item) {
+    bag.push(item);
+    updateBagUI();
+    showToast(`${item.brand} added to Bag!`);
+  }
+}
