@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fashion Store - Online Shopping</title>
   <link rel="stylesheet" href="style.css" />
-  <!-- Font Awesome for Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 </head>
 <body>
@@ -13,132 +12,10 @@
   <!-- Top Navigation Bar -->
   <header class="navbar">
     <div class="nav-left">
-      <a href="#" class="logo">M</a>
-      <nav class="nav-links">
-        <a href="#">MEN</a>
-        <a href="#">WOMEN</a>
-        <a href="#">KIDS</a>
-        <a href="#">HOME</a>
-        <a href="#">BEAUTY</a>
-        <a href="#">GENZ</a>
-        <a href="#">STUDIO <span class="badge-new">NEW</span></a>
-      </nav>
-    </div>
-
-    <div class="search-bar">
-      <i class="fa-solid fa-magnifying-glass"></i>
-      <input type="text" id="searchInput" placeholder="Search for products, brands and more" />
-    </div>
-
-    <div class="nav-actions">
-      <div class="action-item">
-        <i class="fa-regular fa-user"></i>
-        <span>Profile</span>
-      </div>
-      <div class="action-item">
-        <i class="fa-regular fa-heart"></i>
-        <span>Wishlist</span>
-      </div>
-      <div class="action-item bag-item">
-        <i class="fa-solid fa-bag-shopping"></i>
-        <span class="bag-count" id="bagCount">0</span>
-        <span>Bag</span>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main Hero Sale Banner -->
-  <section class="hero-section">
-    <div class="hero-banner">
-      <div class="banner-left">
-        <div class="sale-shield">
-          <span class="small-text">END OF</span>
-          <span class="big-text">REASON</span>
-          <span class="small-text red">SALE</span>
-        </div>
-      </div>
-
-      <div class="banner-center">
-        <div class="cta-buttons">
-          <button class="shop-btn" onclick="filterCategory('Men')">HIM <i class="fa-solid fa-circle-chevron-right"></i></button>
-          <button class="shop-btn" onclick="filterCategory('Women')">HER <i class="fa-solid fa-circle-chevron-right"></i></button>
-        </div>
-      </div>
-
-      <div class="banner-right">
-        <h2 class="sale-live-top">SALE IS</h2>
-        <h1 class="sale-live-bottom">LIVE</h1>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sponsors Strip -->
-  <section class="sponsors-strip">
-    <div class="sponsor-box">
-      <p>CO-POWERED BY</p>
-      <div class="brand-logo derma">THE <strong>derma</strong> <span class="co">co</span></div>
-    </div>
-    <div class="divider"></div>
-    <div class="sponsor-box">
-      <p>POWERED BY</p>
-      <div class="brand-logo levis">LEVI'S</div>
-    </div>
-    <div class="divider"></div>
-    <div class="sponsor-box">
-      <p>CO-POWERED BY</p>
-      <div class="brand-logo uspa">U.S. POLO ASSN.</div>
-    </div>
-  </section>
-
-  <!-- Bank Offers Strip -->
-  <section class="bank-strip">
-    <div class="bank-card icici">ICICI Bank</div>
-    <div class="bank-card kotak">kotak</div>
-    <div class="bank-card yes">YES BANK</div>
-    <div class="discount-text">10% Instant Discount*</div>
-  </section>
-
-  <!-- Product Grid Section (Interactive) -->
-  <section class="products-section">
-    <div class="section-header">
-      <h2 id="gridTitle">TRENDING DEALS</h2>
-      <button class="reset-btn" onclick="filterCategory('All')">Show All</button>
-    </div>
-    <div class="product-grid" id="productGrid">
-      <!-- Products are injected by script.js -->
-    </div>
-  </section>
-
-  <script src="script.js"></script>
-</body>
-</html>
-<section class="hero-section">
-    <div class="hero-image-container">
-      <img src="banner.png" alt="Sale Banner" class="hero-img" />
-      <div class="cta-buttons overlay-buttons">
-        <button class="shop-btn" onclick="filterCategory('Men')">HIM <i class="fa-solid fa-circle-chevron-right"></i></button>
-        <button class="shop-btn" onclick="filterCategory('Women')">HER <i class="fa-solid fa-circle-chevron-right"></i></button>
-      </div>
-    </div>
-  </section>
-  <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fashion Store - Online Shopping</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-</head>
-<body>
-
-  <!-- Top Navigation Bar -->
-  <header class="navbar">
-    <div class="nav-left">
-      <a href="#" class="logo" onclick="filterCategory('All')">M</a>
+      <a href="#top" class="logo" onclick="filterCategory('All')">M</a>
       <nav class="nav-links">
         <a href="#products" onclick="filterCategory('Men')">MEN</a>
-        <a href="#products" onclick="filterCategory('Women')">WOMEN</a>
+        <a href="#women-clothes-section" onclick="openWomenClothesSection()">WOMEN</a>
         <a href="#products" onclick="filterCategory('Kids')">KIDS</a>
         <a href="#products" onclick="filterCategory('Home')">HOME</a>
         <a href="#products" onclick="filterCategory('Beauty')">BEAUTY</a>
@@ -162,7 +39,7 @@
         <span class="badge-count" id="wishCount">0</span>
         <span>Wishlist</span>
       </div>
-      <div class="action-item bag-item" onclick="openDrawer('bagDrawer')">
+      <div class="action-item" onclick="openDrawer('bagDrawer')">
         <i class="fa-solid fa-bag-shopping"></i>
         <span class="badge-count" id="bagCount">0</span>
         <span>Bag</span>
@@ -172,39 +49,123 @@
 
   <!-- Main Hero Sale Banner -->
   <section class="hero-section">
-    <div class="hero-banner">
-      <div class="banner-left">
-        <div class="sale-shield">
-          <span class="small-text">END OF</span>
-          <span class="big-text">REASON</span>
-          <span class="small-text red">SALE</span>
-        </div>
+    <div class="hero-image-container">
+      <img
+        src="banner.png"
+        alt="Sale Banner"
+        class="hero-img"
+        onerror="this.style.display='none'; document.getElementById('fallbackBanner').style.display='flex';"
+      />
+      <div class="fallback-banner" id="fallbackBanner" style="display: none;">
+        <div class="sale-badge">END OF REASON SALE</div>
+        <div class="live-text">SALE IS <span>LIVE</span></div>
       </div>
-
-      <div class="banner-center">
-        <div class="cta-buttons">
-          <button class="shop-btn" onclick="filterCategory('Men')">HIM <i class="fa-solid fa-circle-chevron-right"></i></button>
-          <button class="shop-btn" onclick="filterCategory('Women')">HER <i class="fa-solid fa-circle-chevron-right"></i></button>
-        </div>
-      </div>
-
-      <div class="banner-right">
-        <h2 class="sale-live-top">SALE IS</h2>
-        <h1 class="sale-live-bottom">LIVE</h1>
+      <div class="overlay-buttons">
+        <button type="button" class="shop-btn" onclick="filterCategory('Men')">
+          HIM <i class="fa-solid fa-circle-chevron-right"></i>
+        </button>
+        <button type="button" class="shop-btn" onclick="openWomenClothesSection()">
+          HER <i class="fa-solid fa-circle-chevron-right"></i>
+        </button>
       </div>
     </div>
   </section>
 
-  <!-- Sponsors Strip (Clickable Brand Filters) -->
+  <!-- Sponsors Strip -->
   <section class="sponsors-strip">
     <div class="sponsor-box clickable" onclick="filterByBrand('THE DERMA CO')">
       <p>CO-POWERED BY</p>
       <div class="brand-logo derma">THE <strong>derma</strong> <span class="co">co</span></div>
     </div>
     <div class="divider"></div>
-    <div class="sponsor-box clickable" onclick="filterByBrand('LEVI\'S')">
+    <div class="sponsor-box clickable" onclick="filterByBrand(&quot;LEVI'S&quot;)">
       <p>POWERED BY</p>
       <div class="brand-logo levis">LEVI'S</div>
     </div>
     <div class="divider"></div>
-    <div class="sponsor-box clickable"
+    <div class="sponsor-box clickable" onclick="filterByBrand('U.S. POLO ASSN.')">
+      <p>CO-POWERED BY</p>
+      <div class="brand-logo uspa">U.S. POLO ASSN.</div>
+    </div>
+  </section>
+
+  <!-- Bank Offers Strip -->
+  <section class="bank-strip">
+    <div class="bank-card icici clickable" onclick="showToast('ICICI Bank: Use code ICICI10 for 10% instant discount!')">ICICI Bank</div>
+    <div class="bank-card kotak clickable" onclick="showToast('Kotak Bank: Use code KOTAK10 above Rs. 1999!')">kotak</div>
+    <div class="bank-card yes clickable" onclick="showToast('YES Bank: 10% Instant Discount on EMI!')">YES BANK</div>
+    <div class="discount-text">10% Instant Discount*</div>
+  </section>
+
+  <!-- Dedicated Women's Clothes Section -->
+  <section class="women-clothes-section" id="women-clothes-section" style="display: none;">
+    <div class="section-header">
+      <div>
+        <h2>WOMEN'S CLOTHES SECTION</h2>
+        <p class="section-subtitle">Explore dresses, ethnic wear, tops &amp; everyday fashion</p>
+      </div>
+      <button type="button" class="reset-btn" onclick="closeWomenClothesSection()">Back to All Products</button>
+    </div>
+
+    <div class="sub-filter-bar">
+      <button type="button" class="sub-filter-btn active" onclick="filterWomenClothes('All', this)">All Clothes</button>
+      <button type="button" class="sub-filter-btn" onclick="filterWomenClothes('Dresses', this)">Dresses</button>
+      <button type="button" class="sub-filter-btn" onclick="filterWomenClothes('Tops & Kurtas', this)">Tops &amp; Kurtas</button>
+      <button type="button" class="sub-filter-btn" onclick="filterWomenClothes('Bottoms', this)">Jeans &amp; Skirts</button>
+    </div>
+
+    <div class="product-grid" id="womenClothesGrid"></div>
+  </section>
+
+  <!-- Main Product Grid Section -->
+  <section class="products-section" id="products">
+    <div class="section-header">
+      <h2 id="gridTitle">TRENDING DEALS</h2>
+      <button type="button" class="reset-btn" onclick="filterCategory('All')">Show All</button>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <!-- Overlay + Drawers + Modal -->
+  <div class="drawer-overlay" id="drawerOverlay" onclick="closeAllOverlays()"></div>
+
+  <aside class="side-drawer" id="bagDrawer">
+    <div class="drawer-header">
+      <h3>Shopping Bag</h3>
+      <button type="button" class="close-btn" onclick="closeAllOverlays()">&times;</button>
+    </div>
+    <div class="drawer-body" id="bagItemsContainer"></div>
+    <div class="drawer-footer">
+      <div class="total-row">
+        <span>Total Amount:</span>
+        <span id="bagTotal">Rs. 0</span>
+      </div>
+      <button type="button" class="checkout-btn" onclick="checkoutBag()">PLACE ORDER</button>
+    </div>
+  </aside>
+
+  <aside class="side-drawer" id="wishlistDrawer">
+    <div class="drawer-header">
+      <h3>My Wishlist</h3>
+      <button type="button" class="close-btn" onclick="closeAllOverlays()">&times;</button>
+    </div>
+    <div class="drawer-body" id="wishlistItemsContainer"></div>
+  </aside>
+
+  <div class="modal-box" id="profileModal">
+    <div class="drawer-header">
+      <h3>Welcome to Fashion Store</h3>
+      <button type="button" class="close-btn" onclick="closeAllOverlays()">&times;</button>
+    </div>
+    <div class="modal-body">
+      <p>Enter your name to continue:</p>
+      <input type="text" id="userNameInput" placeholder="e.g. Rahul Sharma" />
+      <button type="button" class="checkout-btn" onclick="saveProfile()">CONTINUE</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toastBox"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
