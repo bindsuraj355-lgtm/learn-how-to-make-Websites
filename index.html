@@ -121,3 +121,90 @@
       </div>
     </div>
   </section>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fashion Store - Online Shopping</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="#" class="logo" onclick="filterCategory('All')">M</a>
+      <nav class="nav-links">
+        <a href="#products" onclick="filterCategory('Men')">MEN</a>
+        <a href="#products" onclick="filterCategory('Women')">WOMEN</a>
+        <a href="#products" onclick="filterCategory('Kids')">KIDS</a>
+        <a href="#products" onclick="filterCategory('Home')">HOME</a>
+        <a href="#products" onclick="filterCategory('Beauty')">BEAUTY</a>
+        <a href="#products" onclick="filterCategory('GenZ')">GENZ</a>
+        <a href="#products" onclick="filterCategory('Studio')">STUDIO <span class="badge-new">NEW</span></a>
+      </nav>
+    </div>
+
+    <div class="search-bar">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="searchInput" placeholder="Search for products, brands and more" />
+    </div>
+
+    <div class="nav-actions">
+      <div class="action-item" onclick="openModal('profileModal')">
+        <i class="fa-regular fa-user"></i>
+        <span id="profileLabel">Profile</span>
+      </div>
+      <div class="action-item" onclick="openDrawer('wishlistDrawer')">
+        <i class="fa-regular fa-heart"></i>
+        <span class="badge-count" id="wishCount">0</span>
+        <span>Wishlist</span>
+      </div>
+      <div class="action-item bag-item" onclick="openDrawer('bagDrawer')">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="badge-count" id="bagCount">0</span>
+        <span>Bag</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Hero Sale Banner -->
+  <section class="hero-section">
+    <div class="hero-banner">
+      <div class="banner-left">
+        <div class="sale-shield">
+          <span class="small-text">END OF</span>
+          <span class="big-text">REASON</span>
+          <span class="small-text red">SALE</span>
+        </div>
+      </div>
+
+      <div class="banner-center">
+        <div class="cta-buttons">
+          <button class="shop-btn" onclick="filterCategory('Men')">HIM <i class="fa-solid fa-circle-chevron-right"></i></button>
+          <button class="shop-btn" onclick="filterCategory('Women')">HER <i class="fa-solid fa-circle-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <div class="banner-right">
+        <h2 class="sale-live-top">SALE IS</h2>
+        <h1 class="sale-live-bottom">LIVE</h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sponsors Strip (Clickable Brand Filters) -->
+  <section class="sponsors-strip">
+    <div class="sponsor-box clickable" onclick="filterByBrand('THE DERMA CO')">
+      <p>CO-POWERED BY</p>
+      <div class="brand-logo derma">THE <strong>derma</strong> <span class="co">co</span></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sponsor-box clickable" onclick="filterByBrand('LEVI\'S')">
+      <p>POWERED BY</p>
+      <div class="brand-logo levis">LEVI'S</div>
+    </div>
+    <div class="divider"></div>
+    <div class="sponsor-box clickable"
