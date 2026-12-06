@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fashion Store - Online Shopping</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="#" class="logo">M</a>
+      <nav class="nav-links">
+        <a href="#">MEN</a>
+        <a href="#">WOMEN</a>
+        <a href="#">KIDS</a>
+        <a href="#">HOME</a>
+        <a href="#">BEAUTY</a>
+        <a href="#">GENZ</a>
+        <a href="#">STUDIO <span class="badge-new">NEW</span></a>
+      </nav>
+    </div>
+
+    <div class="search-bar">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="searchInput" placeholder="Search for products, brands and more" />
+    </div>
+
+    <div class="nav-actions">
+      <div class="action-item">
+        <i class="fa-regular fa-user"></i>
+        <span>Profile</span>
+      </div>
+      <div class="action-item">
+        <i class="fa-regular fa-heart"></i>
+        <span>Wishlist</span>
+      </div>
+      <div class="action-item bag-item">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="bag-count" id="bagCount">0</span>
+        <span>Bag</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Hero Sale Banner -->
+  <section class="hero-section">
+    <div class="hero-banner">
+      <div class="banner-left">
+        <div class="sale-shield">
+          <span class="small-text">END OF</span>
+          <span class="big-text">REASON</span>
+          <span class="small-text red">SALE</span>
+        </div>
+      </div>
+
+      <div class="banner-center">
+        <div class="cta-buttons">
+          <button class="shop-btn" onclick="filterCategory('Men')">HIM <i class="fa-solid fa-circle-chevron-right"></i></button>
+          <button class="shop-btn" onclick="filterCategory('Women')">HER <i class="fa-solid fa-circle-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <div class="banner-right">
+        <h2 class="sale-live-top">SALE IS</h2>
+        <h1 class="sale-live-bottom">LIVE</h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sponsors Strip -->
+  <section class="sponsors-strip">
+    <div class="sponsor-box">
+      <p>CO-POWERED BY</p>
+      <div class="brand-logo derma">THE <strong>derma</strong> <span class="co">co</span></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sponsor-box">
+      <p>POWERED BY</p>
+      <div class="brand-logo levis">LEVI'S</div>
+    </div>
+    <div class="divider"></div>
+    <div class="sponsor-box">
+      <p>CO-POWERED BY</p>
+      <div class="brand-logo uspa">U.S. POLO ASSN.</div>
+    </div>
+  </section>
+
+  <!-- Bank Offers Strip -->
+  <section class="bank-strip">
+    <div class="bank-card icici">ICICI Bank</div>
+    <div class="bank-card kotak">kotak</div>
+    <div class="bank-card yes">YES BANK</div>
+    <div class="discount-text">10% Instant Discount*</div>
+  </section>
+
+  <!-- Product Grid Section (Interactive) -->
+  <section class="products-section">
+    <div class="section-header">
+      <h2 id="gridTitle">TRENDING DEALS</h2>
+      <button class="reset-btn" onclick="filterCategory('All')">Show All</button>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <!-- Products are injected by script.js -->
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
