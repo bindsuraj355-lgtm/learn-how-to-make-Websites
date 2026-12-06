@@ -381,4 +381,100 @@ body {
 
 .add-bag-btn:hover {
   background: #e6325c;
+}/* =========================================
+   ADD-ON: IMAGE & MOBILE PHONE COMPATIBILITY
+   ========================================= */
+.hero-image-container {
+  position: relative;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay-buttons {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 0;
+  gap: 140px;
+}
+
+/* Mobile Phone Screen Rules */
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+    padding: 10px 4%;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding-top: 8px;
+    border-top: 1px solid #f0f0f0;
+    gap: 16px;
+    white-space: nowrap;
+  }
+
+  .search-bar {
+    order: 2;
+    width: 100%;
+  }
+
+  .action-item span:not(.bag-count) {
+    display: none;
+  }
+
+  .overlay-buttons {
+    bottom: 10px;
+    gap: 20px;
+  }
+
+  .shop-btn {
+    padding: 6px 14px;
+    font-size: 12px;
+  }
+
+  .sponsors-strip {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .bank-strip {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .discount-text {
+    border-left: none;
+    padding-left: 0;
+    font-size: 16px;
+    width: 100%;
+    text-align: center;
+  }
+
+  /* 2-Column Grid for Mobile Phones */
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .product-card img {
+    height: 185px;
+  }
 }

@@ -10,7 +10,7 @@ const products = [
   },
   {
     id: 2,
-    brand: "NIYKAA",
+    brand: "NIKAA",
     title: "Women Red Asymmetric Dress",
     category: "Women",
     price: 2199,
@@ -33,7 +33,45 @@ const products = [
     category: "Women",
     price: 449,
     discount: "(10% OFF)",
-    image: ""C:\e commerse website\Screenshot 2026-08-06 181354.png"
+    image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=500&q=60"
+  }
+  ,
+  {
+    id: 5,
+    brand: "NIKE",
+    title: "Unisex Air Running Sneakers",
+    category: "Men",
+    price: 3495,
+    discount: "(30% OFF)",
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: 6,
+    brand: "ZARA",
+    title: "Women Floral Summer Maxi",
+    category: "Women",
+    price: 1899,
+    discount: "(35% OFF)",
+    image: "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: 7,
+    brand: "FOSSIL",
+    title: "Chronograph Leather Watch",
+    category: "Men",
+    price: 5499,
+    discount: "(25% OFF)",
+    image: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: 8,
+    brand: "ALDO",
+    title: "Structured Quilted Handbag",
+    category: "Women",
+    price: 2799,
+    discount: "(40% OFF)",
+    image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80"
+  }
 ];
 
 let bagCount = 0;
